@@ -42,13 +42,13 @@ Defaults (override with flags): bench `~/frappe/bt`, site `vidira.localhost`. Ev
 | 4 | india_payroll | frappe/india-payroll | version-16 | public |
 | 5 | india_banking_connector | aerele/india-banking-connector | version-16 | public |
 | 6 | india_banking | aerele/india-banking | version-16 | public |
-| 7 | btbanking | Build-Together-LLC/btbanking | Bt | public |
+| 7 | aubanking | amansfrappe/aubanking | Bt | public |
 | 8 | raven | The-Commit-Company/Raven | main | public |
 | 9 | frappe_whatsapp | Build-Together-LLC/frappe_whatsapp | BT | public |
 | 10 | drive_bucket | Build-Together-LLC/drive_bucket | develop | **private** |
 | 11 | vidira_group | Vidira-Innovations/vidira_group | develop | **private** |
 
-The order is a real dependency order: hrms and india_compliance need erpnext, india_payroll needs hrms, btbanking needs india_banking_connector, vidira_group needs india_compliance.
+The order is a real dependency order: hrms and india_compliance need erpnext, india_payroll needs hrms, aubanking needs india_banking_connector, vidira_group needs india_compliance.
 
 ## Requirements (already true on this Mac)
 
@@ -200,7 +200,7 @@ bench get-app https://github.com/resilient-tech/india-compliance --branch versio
 bench get-app https://github.com/frappe/india-payroll --branch version-16
 bench get-app https://github.com/aerele/india-banking-connector --branch version-16
 bench get-app https://github.com/aerele/india-banking --branch version-16
-bench get-app https://github.com/Build-Together-LLC/btbanking --branch Bt
+bench get-app https://github.com/amansfrappe/aubanking --branch Bt
 bench get-app https://github.com/The-Commit-Company/Raven --branch main
 bench get-app https://github.com/Build-Together-LLC/frappe_whatsapp --branch BT
 bench get-app https://github.com/Build-Together-LLC/drive_bucket --branch develop
@@ -208,7 +208,7 @@ bench get-app https://github.com/Vidira-Innovations/vidira_group --branch develo
 
 # 6. Install on the site, in this order
 for app in payments hrms india_compliance india_payroll india_banking_connector india_banking \
-           btbanking raven frappe_whatsapp drive_bucket vidira_group; do
+           aubanking raven frappe_whatsapp drive_bucket vidira_group; do
   bench --site vidira.localhost install-app "$app" || break
 done
 
@@ -331,7 +331,7 @@ then `brew services restart mariadb@11.8`.
 - **Restore and slim are destructive and never part of a full run.** They only run when you ask (`--only restore` / `--only slim`) and confirm (typed site name or `--confirm`; `--yes` is not enough). Slim only ever touches tables named in `slim-tables.txt`: never transactions or master data.
 - **Other sites share this bench and this script.** `autorider-site-setup` (a sibling folder) calls this engine with its own `apps.tsv`; keep both folders together in `~/skillset/skills/vidira/`.
 - **Dropping a site** only happens on your explicit choice and typed confirmation; bench archives a backup under `sites/../archived_sites/`.
-- The apps `btbanking`, `drive_bucket`, `vidira_group` (and `frappe_whatsapp`, `raven`, the banking apps) are only **installed**. Their own settings and credentials still need to be configured inside the site.
+- The apps `aubanking`, `drive_bucket`, `vidira_group` (and `frappe_whatsapp`, `raven`, the banking apps) are only **installed**. Their own settings and credentials still need to be configured inside the site.
 
 ## Keeping it up to date
 

@@ -1,6 +1,6 @@
 ---
 name: vidira-site-setup
-description: Create a fresh `vidira.localhost` Frappe site on the local version-16 bench, then clone (on the right branches) and install the full Vidira app set, build, migrate, verify, and stop the bench. Use when the user asks to set up, recreate, reset or rebuild vidira.localhost, or to get and install the Vidira apps (hrms, india_compliance, india_payroll, india_banking, btbanking, raven, frappe_whatsapp, drive_bucket, vidira_group) on a local bench. Checks the bench is v16 and GitHub auth first.
+description: Create a fresh `vidira.localhost` Frappe site on the local version-16 bench, then clone (on the right branches) and install the full Vidira app set, build, migrate, verify, and stop the bench. Use when the user asks to set up, recreate, reset or rebuild vidira.localhost, or to get and install the Vidira apps (hrms, india_compliance, india_payroll, india_banking, aubanking, raven, frappe_whatsapp, drive_bucket, vidira_group) on a local bench. Checks the bench is v16 and GitHub auth first.
 ---
 
 # Vidira site setup (local Frappe v16 bench on macOS)
@@ -133,7 +133,7 @@ For each row of `apps.tsv`, in order:
 bench --site vidira.localhost install-app <app>
 ```
 
-One at a time, exit on first failure. Order encodes real dependencies: `hrms`/`india_compliance` need erpnext; `india_payroll` needs hrms; `btbanking` needs `india_banking_connector`; `vidira_group` needs erpnext + india_compliance.
+One at a time, exit on first failure. Order encodes real dependencies: `hrms`/`india_compliance` need erpnext; `india_payroll` needs hrms; `aubanking` needs `india_banking_connector`; `vidira_group` needs erpnext + india_compliance.
 
 Known failure modes:
 
@@ -203,4 +203,4 @@ Never part of a full run. Only when the user asks. Both are destructive: use Ask
 - Anything skipped, retried (e.g. `--force`) or changed on their system (e.g. `brew install libmagic`).
 - Confirmation the bench is stopped and the ports are free.
 - How to use it: `cd <BENCH> && bench use vidira.localhost && bench start`, then http://vidira.localhost:8000, login `Administrator` with the password they set.
-- Note that `btbanking`, `drive_bucket`, `vidira_group` (and `frappe_whatsapp`/`raven`/banking apps) may need their own credentials or settings; the skill only installs them.
+- Note that `aubanking`, `drive_bucket`, `vidira_group` (and `frappe_whatsapp`/`raven`/banking apps) may need their own credentials or settings; the skill only installs them.
