@@ -10,7 +10,7 @@
 4	india_payroll	https://github.com/frappe/india-payroll	version-16	public
 5	india_banking_connector	https://github.com/aerele/india-banking-connector	version-16	public
 6	india_banking	https://github.com/aerele/india-banking	version-16	public
-7	aubanking	https://github.com/amansfrappe/aubanking	AU	public
+7	aubanking	https://github.com/amansfrappe/aubanking	au	public
 8	raven	https://github.com/The-Commit-Company/Raven	main	public
 9	frappe_whatsapp	https://github.com/Build-Together-LLC/frappe_whatsapp	BT	public
 10	drive_bucket	https://github.com/Build-Together-LLC/drive_bucket	develop	private

@@ -200,7 +200,7 @@ bench get-app https://github.com/resilient-tech/india-compliance --branch versio
 bench get-app https://github.com/frappe/india-payroll --branch version-16
 bench get-app https://github.com/aerele/india-banking-connector --branch version-16
 bench get-app https://github.com/aerele/india-banking --branch version-16
-bench get-app https://github.com/amansfrappe/aubanking --branch AU
+bench get-app https://github.com/amansfrappe/aubanking --branch au
 bench get-app https://github.com/The-Commit-Company/Raven --branch main
 bench get-app https://github.com/Build-Together-LLC/frappe_whatsapp --branch BT
 bench get-app https://github.com/Build-Together-LLC/drive_bucket --branch develop
