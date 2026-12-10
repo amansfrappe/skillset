@@ -1,0 +1,18 @@
+{
+  "releases": [
+    {"date": "2026-01-15", "product": "Storefront", "site": "shop.example.com", "status": "Deployed", "recorded_as": "Deployment notes #1",
+     "notes_name": "2026-01-15 Storefront Notes", "prs": ["storefront#10"], "tickets": ["ABC-1"]}
+  ],
+  "other_tasks": [
+    {"product": "Internal", "title": "Server restore drill", "outcome": "Completed", "owner": "Full Name", "start": "2026-01-03", "end": "2026-01-04",
+     "notes": "", "links": [["PR", "storefront#11", "https://github.com/example-org/storefront/pull/11"]]}
+  ],
+  "overrides": {"ABC-7": {"outcome": "In progress / attempted", "note": "Reverted before release.", "unreleased": true}},
+  "reverted_prs": ["storefront#12"],
+  "meetings": {"1a2b3c4d": {"product": "Storefront", "title": "Release planning", "outcome": "Agreed the release list.", "tickets": ["ABC-1"]}},
+  "docs": [{"url": "https://docs.google.com/document/d/DOC_ID", "product": "Storefront", "kind": "Spec", "what": "Checkout spec"}],
+  "email_tab": "Vendor Emails",
+  "emails": [{"date": "2026-01-09", "from": "Full Name", "to": "Vendor", "said": "Asked for test credentials.", "open": "Waiting for reply.", "ticket": "ABC-1"}],
+  "notes": ["Mailbox not accessed; only the pasted vendor thread is summarised."],
+  "month_notes": []
+}

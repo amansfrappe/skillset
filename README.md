@@ -77,6 +77,7 @@ line is what decides when a skill fires — edit it, not the body, if a skill tr
 | `self-improvement` | Captures learnings, errors, and corrections to enable continuous improvement. Use when: (1) A command or operation fails unexpectedly, (2) User... |
 | `server-scripts` | Frappe server-side Python patterns for controllers, document events, whitelisted APIs, background jobs, and database operations |
 | `testing-patterns` | How to write robust Frappe tests — FrappeTestCase, factories, mocking frappe.sendmail / external HTTP, permission tests, change_settings,... |
+| `team-work-sheet` | Excel workbook of everything a team did, attempted and delivered over any date range, split by month, with links to tickets, PRs, release notes and documents; asks for credentials and sources first and checks the file for secrets before sharing |
 | `timesheet-suite` | Turn a daily work update (notes, chat, PR and Jira links) into a Frappe Timesheet JSON plus Slack/Teams/Gmail/WhatsApp/Discord messages for ANY Frappe site; optional GitHub/Jira enrichment, draft sync to the site and Discord/Slack posting |
 | `user-research` | Plan, conduct, and synthesize user research |
 | `ux-copy` | Write or review UX copy — microcopy, error messages, empty states, CTAs |
